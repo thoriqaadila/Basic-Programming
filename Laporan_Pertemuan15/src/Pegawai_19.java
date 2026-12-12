@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Pegawai_00 {
+public class Pegawai_19 {
 
     public static int cariJamTerbanyak(int[] jamKerja) {
         int terbanyak = jamKerja[0];

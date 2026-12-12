@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class NilaiMhs00 {
+public class NilaiMhs19 {
 
     public static double hitungNilaiAkhir(double kuis, double uts, double uas, double rataTugas) {
         return 0.35 * kuis + 0.15 * uts + 0.30 * uas + 0.20 * rataTugas;

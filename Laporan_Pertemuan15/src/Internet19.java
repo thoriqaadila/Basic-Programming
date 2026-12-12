@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Internet00 {
+public class Internet19 {
 
     public static double hitungRataRata(double[] hasilUji, int jumlahGagal) {
         double total = 0;
